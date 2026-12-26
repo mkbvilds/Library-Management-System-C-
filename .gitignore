@@ -1,0 +1,9 @@
+# build output
+librarymanagementsystem
+*.exe
+*.o
+# data files the program writes
+users.txt
+members.txt
+books.txt
+book_borrowing_history_report.txt
